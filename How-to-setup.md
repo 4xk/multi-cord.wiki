@@ -9,13 +9,13 @@ Now edit the code:
 ``
 webhook1 = 'hook1'
 webhook2 = 'hook2`
-``
+`
 to look like:
-``
+`
 webhook1 = 'https://discordapp.com/api/webhooks/YOUR_WEBHOOK'
 
 webhook2 = 'https://discordapp.com/api/webhooks/YOUR_2ND_WEBHOOK`
-``
+`
 
 Now finally, Go to credentials.py and edit
 `BOT_TOKEN = 'token`
